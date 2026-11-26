@@ -30,7 +30,7 @@ O VisionApp captura o rosto pela câmera do celular, compara com uma base de ide
     <td align="center"><a href="https://github.com/whosbea"><img src="https://github.com/whosbea.png?size=100" width="80" alt="Beatriz"/><br/><b>Beatriz</b></a><br/><sub>@whosbea</sub></td>
     <td align="center"><a href="https://github.com/cristovam10000"><img src="https://github.com/cristovam10000.png?size=100" width="80" alt="Cristovam"/><br/><b>Cristovam</b></a><br/><sub>@cristovam10000</sub></td>
     <td align="center"><a href="https://github.com/gustavodovale"><img src="https://github.com/gustavodovale.png?size=100" width="80" alt="Gustavo"/><br/><b>Gustavo</b></a><br/><sub>@gustavodovale</sub></td>
-    <td align="center"><a href="https://github.com/lucascesar1107"><img src="https://github.com/lucascesar1107.png?size=100" width="80" alt="Lucas"/><br/><b>Lucas</b></a><br/><sub>@lucascesar1107</sub></td>
+    <td align="center"><a href="https://github.com/lcsp14"><img src="https://github.com/lcsp14.png?size=100" width="80" alt="Lucas"/><br/><b>Lucas</b></a><br/><sub>@lcsp14</sub></td>
     <td align="center"><a href="https://github.com/Furvos"><img src="https://github.com/Furvos.png?size=100" width="80" alt="Nicolas"/><br/><b>Nicolas</b></a><br/><sub>@Furvos</sub></td>
   </tr>
 </table>
@@ -39,8 +39,8 @@ O VisionApp captura o rosto pela câmera do celular, compara com uma base de ide
 
 | Repositório | Stack | Responsáveis |
 |---|---|---|
-| **[visionapp-app-api](https://github.com/visionapp-projeto/visionapp-app-api)** | Python · FastAPI · face_recognition · OpenCV · PostgreSQL/pgvector · MinIO | @and3510 · @whosbea · @cristovam10000 · @gustavodovale · @lucascesar1107 · @Furvos |
-| **[visionapp-app-mobile](https://github.com/visionapp-projeto/visionapp-app-mobile)** | Dart · Flutter · Google ML Kit · Keycloak (OIDC + PKCE) | @and3510 · @whosbea · @cristovam10000 · @gustavodovale · @lucascesar1107 |
+| **[visionapp-app-api](https://github.com/visionapp-projeto/visionapp-app-api)** | Python · FastAPI · face_recognition · OpenCV · PostgreSQL/pgvector · MinIO | @and3510 · @whosbea · @cristovam10000 · @gustavodovale · @lcsp14 · @Furvos |
+| **[visionapp-app-mobile](https://github.com/visionapp-projeto/visionapp-app-mobile)** | Dart · Flutter · Google ML Kit · Keycloak (OIDC + PKCE) | @and3510 · @whosbea · @cristovam10000 · @gustavodovale · @lcsp14 |
 
 ## Princípios
 
